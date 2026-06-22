@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .neu {
+    @apply bg-neu-base shadow-neu rounded-2xl;
+  }
+  .neu-sm {
+    @apply bg-neu-base shadow-neu-sm rounded-xl;
+  }
+  .neu-inset {
+    @apply bg-neu-base shadow-neu-inset rounded-2xl;
+  }
+}
+
+body {
+  background-color: #e0e5ec;
+}
